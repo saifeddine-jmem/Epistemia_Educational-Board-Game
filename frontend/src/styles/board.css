@@ -1,0 +1,85 @@
+.game-board {
+  display: grid;
+  grid-template-columns: repeat(9, 1fr);
+  gap: var(--space-sm);
+  padding: var(--space-md);
+  background: linear-gradient(135deg, #FAFAF8 0%, #F0EFE9 100%);
+  border-radius: var(--border-radius);
+  box-shadow: var(--shadow-xl);
+  border: 3px solid var(--color-gold);
+}
+
+.square {
+  aspect-ratio: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--border-radius);
+  border: 2px solid var(--color-burgundy);
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  font-weight: bold;
+  font-size: 0.8rem;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+}
+
+.square:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 16px rgba(244, 196, 48, 0.2);
+}
+
+.square.has-players {
+  box-shadow: 0 0 15px rgba(244, 196, 48, 0.6), inset 0 0 8px rgba(244, 196, 48, 0.2);
+  border-color: var(--color-gold);
+}
+
+.square.current {
+  box-shadow: 0 0 20px rgba(244, 196, 48, 0.8), inset 0 0 10px rgba(244, 196, 48, 0.3);
+  transform: scale(1.15);
+  border-color: var(--color-gold);
+}
+
+.players-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  flex-wrap: wrap;
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+  padding: 2px;
+}
+
+.player-circle {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.65rem;
+  font-weight: bold;
+  color: white;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+  transition: transform 0.2s ease;
+}
+
+.player-circle:hover {
+  transform: scale(1.2);
+}
+
+.player-number {
+  font-size: 0.6rem;
+}
+
+.square-number {
+  font-size: 0.7rem;
+  position: absolute;
+  bottom: 2px;
+  right: 4px;
+  z-index: 10;
+}

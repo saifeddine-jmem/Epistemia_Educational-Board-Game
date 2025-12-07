@@ -1,0 +1,14 @@
+.layout {
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--color-beige);
+}
+
+.screen {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-lg);
+}
